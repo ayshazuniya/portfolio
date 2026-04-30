@@ -50,7 +50,7 @@ function App() {
       </nav>
 
       {/* Hero Section */}
-      <header className="hero" style={{ backgroundImage: `linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.9)), url('/hero-bg.png')` }}>
+      <header className="hero" style={{ backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.5), rgba(248, 250, 252, 0.9)), url('/hero-light-bg.png')` }}>
         <div className="hero-content">
           <span className="badge">Available for Work</span>
           <h1 className="hero-title">
